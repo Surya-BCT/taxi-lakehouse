@@ -9,3 +9,5 @@ metastore_db/
 .env
 *.parquet
 *.csv
+scripts/sample_run.py
+derby.log
