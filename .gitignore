@@ -11,3 +11,4 @@ metastore_db/
 *.csv
 scripts/sample_run.py
 derby.log
+CLAUDE.md
